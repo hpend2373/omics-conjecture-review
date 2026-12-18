@@ -1,0 +1,12 @@
+# Casebook: reusable checks from Genome Gazing
+
+Source: [public index](https://conjectures.claude.com/genome-gazing) and [Anthropic technical paper](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena), Figure 1 and Results. The paper reports about 2.3 million leads, roughly 331,000 flagged as promising, roughly 60,000 posted for human review, around 2,000 engaged with, 270 curated, and four experimentally tested with supporting results. These are different stages, not a validation-rate calculation: the tested subset is selected.
+
+| Example | Observation versus inference | Check to carry over |
+|---|---|---|
+| [Shark olfactory receptors](https://conjectures.claude.com/genome-gazing/22), Fig. 1b–c | High expression versus classical receptor families is not proof of odor sensing. Inclusion of another candidate family can change the majority claim. | Show the denominator and test plausible alternative reference sets. Separate tissue enrichment, cellular localization, and function. |
+| [MC38 sample identity](https://conjectures.claude.com/genome-gazing/290), Figs. 1–2 | The MC38 label spans genetic groups. Separation of two groups in germline variants supports different origins for those groups; it does not establish the exact historical origin of every group. | Check donor fingerprints, sample lineage, source-study independence, and whether filtering could remove shared markers. Don't treat metadata labels as ancestry. |
+| [Peanut leaf imprinting](https://conjectures.claude.com/genome-gazing/232), Fig. 1 | Allelic imbalance and methylation are consistent with imprinting, but a single hybrid cross cannot rule out allele-specific effects unrelated to which parent supplied the allele. | Seek reciprocal comparisons and more families; check reference-alignment bias. If effect follows genotype rather than parent of origin, revise the claim. |
+| [Arthropod transcript assembly](https://conjectures.claude.com/genome-gazing/297), Fig. 1 | Joined transcripts map to distant loci. Some spider data were aligned to a related species, so chromosome assignment has a separate evidence burden. | Check a matching assembly, unique alignment, and independent data. Keep the transcript claim separate from the claim of a functional protein. |
+
+Use these as decision examples, not as evidence for a different organism, dataset, or phenotype. The catalog's own case pages are primary sources for Anthropic's claims, not independent confirmation of them.
