@@ -44,7 +44,7 @@ ChatGPT에서 설치된 **omics-conjecture-ideas**를 선택합니다. Codex에�
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-git clone https://github.com/hpend2373/omics-conjecture-ideas.git \
+git clone https://github.com/hpend2373/omics-conjecture-review.git \
   "${CODEX_HOME:-$HOME/.codex}/skills/omics-conjecture-ideas"
 ```
 
