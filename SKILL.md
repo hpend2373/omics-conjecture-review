@@ -1,9 +1,9 @@
 ---
-name: omics-conjecture-review
+name: omics-conjecture-ideas
 description: Draw research ideas for benign public omics work from Anthropic's Claude Conjectures catalog and the technical paper behind it. On a research question, study plan, dataset triage, or unexpected finding, borrow the idea pattern behind relevant entries (which expectation broke, in which data, and which check decided it), re-pose it on the user's organism, tissue and dataset, then generate, narrow and audit falsifiable hypotheses. Also grades direct overlaps with catalog entries and reviews the evidence for a claim.
 ---
 
-# Omics Conjecture Review
+# Omics Conjecture Ideas
 
 Use the Claude Conjectures catalog and the paper behind it as a source of ideas, not only as a list to look a question up in. Each entry records an expectation that public data broke and the checks that kept or narrowed the claim. Borrow that pattern, re-pose it on the user's data, and make the resulting hypothesis earn its place without confusing an annotation, an association, or a predicted mechanism with a discovery. A borrowed idea is a prompt for a question: it is never evidence for the user's claim and never confirmation of the entry.
 

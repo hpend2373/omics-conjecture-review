@@ -1,10 +1,10 @@
-# omics-conjecture-review
+# omics-conjecture-ideas
 
 [English](README.md) · **한국어**
 
 [Anthropic의 Claude Conjectures 카탈로그](https://conjectures.claude.com/genome-gazing)와 그 기술 문서에서 오믹스 연구 아이디어를 가져오는 스킬입니다. 카탈로그의 각 가설에는 공개 데이터가 깨뜨린 기대와, 그 주장을 살리거나 좁힌 점검이 기록되어 있습니다. 스킬은 그 발상의 틀을 빌려 내 생물종·조직·데이터에 다시 대입하고, 반증할 수 있는 가설로 만듭니다.
 
-![파란 넥타이를 맨 흰곰이 세포와 DNA 그림이 실린 생물학 교재를 읽는 모습.](assets/omics-conjecture-review-banner.png)
+![파란 넥타이를 맨 흰곰이 세포와 DNA 그림이 실린 생물학 교재를 읽는 모습.](assets/omics-conjecture-ideas-banner.png)
 
 아이디어를 빌리는 것과 일치하는 가설을 찾는 것은 다릅니다. 같은 종이나 키워드가 나온다고 같은 연구 질문은 아니므로, 겹치는 정도는 따로 등급을 매기고 빌려온 아이디어에는 모두 추측이라고 표시합니다.
 
@@ -40,12 +40,12 @@ Claude Conjectures와 대조해줘. 관찰된 결과와 아직 추정인 부분�
 
 ## 사용하기
 
-ChatGPT에서 설치된 **omics-conjecture-review**를 선택합니다. Codex에서는 이 저장소를 사용자 스킬 폴더에 복제해서 쓸 수도 있습니다.
+ChatGPT에서 설치된 **omics-conjecture-ideas**를 선택합니다. Codex에서는 이 저장소를 사용자 스킬 폴더에 복제해서 쓸 수도 있습니다.
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-git clone https://github.com/hpend2373/omics-conjecture-review.git \
-  "${CODEX_HOME:-$HOME/.codex}/skills/omics-conjecture-review"
+git clone https://github.com/hpend2373/omics-conjecture-ideas.git \
+  "${CODEX_HOME:-$HOME/.codex}/skills/omics-conjecture-ideas"
 ```
 
 기존 설치를 덮어쓰지 않도록 비어 있는 경로를 사용하세요. 별도 패키지는 필요 없고, 카탈로그를 조회하려면 웹에 접근할 수 있어야 합니다.
