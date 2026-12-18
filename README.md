@@ -1,10 +1,10 @@
-# omics-conjecture-review
+# omics-conjecture-ideas
 
 **English** · [한국어](README.ko.md)
 
 An agent skill that draws research ideas for omics work from [Anthropic’s Claude Conjectures catalog](https://conjectures.claude.com/genome-gazing) and the technical paper behind it. Each catalog entry records an expectation that public data broke and the checks that kept or narrowed the claim. The skill borrows that pattern, re-poses it on your organism, tissue and dataset, and turns it into a hypothesis you can try to falsify.
 
-![A white bear in a blue tie reads an open biology textbook showing a cell and a DNA double helix.](assets/omics-conjecture-review-banner.png)
+![A white bear in a blue tie reads an open biology textbook showing a cell and a DNA double helix.](assets/omics-conjecture-ideas-banner.png)
 
 Borrowing an idea is not the same as finding a match. A shared keyword does not make two research questions comparable, so the skill grades the overlap separately and labels every borrowed idea as speculative.
 
@@ -41,12 +41,12 @@ The skill works with public, non-sensitive expression, annotation and sample met
 
 ## Use the skill
 
-In ChatGPT, select **omics-conjecture-review** from your installed Skills. In Codex, you can also install the repository as a user-level skill:
+In ChatGPT, select **omics-conjecture-ideas** from your installed Skills. In Codex, you can also install the repository as a user-level skill:
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-git clone https://github.com/hpend2373/omics-conjecture-review.git \
-  "${CODEX_HOME:-$HOME/.codex}/skills/omics-conjecture-review"
+git clone https://github.com/hpend2373/omics-conjecture-ideas.git \
+  "${CODEX_HOME:-$HOME/.codex}/skills/omics-conjecture-ideas"
 ```
 
 Use an unused destination so you don’t overwrite an existing installation. No package installation is needed; live matching needs web access.
