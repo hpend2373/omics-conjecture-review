@@ -45,7 +45,7 @@ In ChatGPT, select **omics-conjecture-ideas** from your installed Skills. In Cod
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-git clone https://github.com/hpend2373/omics-conjecture-ideas.git \
+git clone https://github.com/hpend2373/omics-conjecture-review.git \
   "${CODEX_HOME:-$HOME/.codex}/skills/omics-conjecture-ideas"
 ```
 
