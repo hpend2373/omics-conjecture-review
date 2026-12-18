@@ -4,7 +4,7 @@
 
 새 오믹스 연구 질문을 던질 때 [Anthropic의 Claude Conjectures 카탈로그](https://conjectures.claude.com/genome-gazing)에서 관련 미해결 가설을 찾아주는 스킬입니다. 가설 원문과 근거를 읽고, 내 데이터로 무엇을 검증할 수 있는지 구분합니다.
 
-![파란 넥타이를 맨 흰곰이 주황색 배경에서 오믹스 히트맵과 근거 체크리스트를 살피는 그림.](assets/omics-conjecture-review-banner.png)
+![파란 넥타이를 맨 흰곰이 생물학 책의 세포 그림을 돋보기로 살피는 모습.](assets/omics-conjecture-review-banner.png)
 
 같은 종이나 키워드가 나온다고 같은 연구 질문은 아닙니다. 생물종, 조직, 측정법, 비교 조건을 확인한 뒤 연결합니다.
 
@@ -41,6 +41,6 @@ git clone https://github.com/hpend2373/omics-conjecture-review.git \
   "${CODEX_HOME:-$HOME/.codex}/skills/omics-conjecture-review"
 ```
 
-비공개 저장소 접근 권한이 필요합니다. 기존 설치를 덮어쓰지 않도록 비어 있는 경로를 사용하세요. 별도 패키지는 필요 없고, 카탈로그를 조회하려면 웹에 접근할 수 있어야 합니다.
+기존 설치를 덮어쓰지 않도록 비어 있는 경로를 사용하세요. 별도 패키지는 필요 없고, 카탈로그를 조회하려면 웹에 접근할 수 있어야 합니다.
 
 [SKILL.md](SKILL.md)에서 시작하세요. [연결 기준](references/catalog-linking.md)과 [가설 검토 사례](references/casebook.md)를 함께 볼 수 있습니다.

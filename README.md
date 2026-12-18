@@ -4,7 +4,7 @@
 
 An agent skill that checks whether a new omics research question overlaps with an open biological conjecture. It finds relevant entries in [Anthropic’s Claude Conjectures catalog](https://conjectures.claude.com/genome-gazing), reads their evidence, and works out what your data can actually test.
 
-![A white bear in a blue tie checks an omics heatmap beside an evidence checklist on an orange banner.](assets/omics-conjecture-review-banner.png)
+![A white bear in a blue tie studies a cell diagram in a biology book with a magnifying glass.](assets/omics-conjecture-review-banner.png)
 
 A shared keyword does not make two research questions comparable. The skill checks the organism, tissue, assay and comparison before calling something a match.
 
@@ -42,6 +42,6 @@ git clone https://github.com/hpend2373/omics-conjecture-review.git \
   "${CODEX_HOME:-$HOME/.codex}/skills/omics-conjecture-review"
 ```
 
-Cloning requires access to this private repository. Use an unused destination. No package installation is needed; live matching needs web access.
+Use an unused destination so you don’t overwrite an existing installation. No package installation is needed; live matching needs web access.
 
 Start with [SKILL.md](SKILL.md). The [matching guide](references/catalog-linking.md) defines the decision rules; the [casebook](references/casebook.md) shows how to check a claim against its evidence.
