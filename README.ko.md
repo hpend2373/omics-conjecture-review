@@ -4,7 +4,7 @@
 
 새 오믹스 연구 질문을 던질 때 [Anthropic의 Claude Conjectures 카탈로그](https://conjectures.claude.com/genome-gazing)에서 관련 미해결 가설을 찾아주는 스킬입니다. 가설 원문과 근거를 읽고, 내 데이터로 무엇을 검증할 수 있는지 구분합니다.
 
-![남색 넥타이를 맨 흰곰이 돋보기로 오믹스 히트맵을 살피며 가설 카드를 대조하는 그림.](assets/omics-conjecture-review-banner.png)
+![파란 넥타이를 맨 흰곰이 주황색 배경에서 오믹스 히트맵과 근거 체크리스트를 살피는 그림.](assets/omics-conjecture-review-banner.png)
 
 같은 종이나 키워드가 나온다고 같은 연구 질문은 아닙니다. 생물종, 조직, 측정법, 비교 조건을 확인한 뒤 연결합니다.
 

@@ -4,7 +4,7 @@
 
 An agent skill that checks whether a new omics research question overlaps with an open biological conjecture. It finds relevant entries in [Anthropic’s Claude Conjectures catalog](https://conjectures.claude.com/genome-gazing), reads their evidence, and works out what your data can actually test.
 
-![A white bear in a navy tie compares an omics heatmap with a hypothesis card through a magnifying glass.](assets/omics-conjecture-review-banner.png)
+![A white bear in a blue tie checks an omics heatmap beside an evidence checklist on an orange banner.](assets/omics-conjecture-review-banner.png)
 
 A shared keyword does not make two research questions comparable. The skill checks the organism, tissue, assay and comparison before calling something a match.
 
